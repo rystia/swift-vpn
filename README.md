@@ -15,7 +15,7 @@
 <p align="center">
   <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift.dmg"><b>Download for Mac</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa"><b>Download for iPhone</b></a>
+  <a href="#iphone"><b>Install on iPhone</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/rystia/swift-vpn/releases">All releases</a>
 </p>
@@ -76,15 +76,22 @@ Requires an Apple Silicon Mac with macOS 26 or later.
 
 ### iPhone
 
-1. Download [Swift-iOS-unsigned.ipa](https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa).
-2. Sign it with your own developer certificate — in ESign, Feather, Sideloadly, zsign or a similar app. The provisioning profile needs **Network Extensions** (Packet Tunnel) and **App Groups**, and one profile signs the app and both of its extensions (the VPN and the widget).
-3. Open Swift, allow it to add a VPN configuration, then paste a key or a subscription link.
+Swift for iPhone goes on from a Mac with **IPA Installer**, a small app from this repository that signs Swift and installs it over the cable:
 
-Requires iOS 26 or later.
+1. On a Mac with Xcode (free in the App Store), download [IPA-Installer.dmg](https://github.com/rystia/swift-vpn/releases/latest/download/IPA-Installer.dmg), drag IPA Installer to Applications and open it. On first launch click **Open Anyway** in System Settings → Privacy & Security, as for Swift.
+2. Download [Swift-iOS-unsigned.ipa](https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa) and drop it onto the IPA Installer window.
+3. Connect the iPhone with a cable, unlock it and tap **Trust**.
+4. Choose **Own certificate**: your .p12 with its password and the provisioning profiles. They need **Network Extensions** (Packet Tunnel) and **App Groups**; one profile can sign the app and both of its extensions (the VPN and the widget). Click **Sign and Install**. A free Apple ID installs Swift too, for 7 days, but the VPN won't start.
+5. If the iPhone asks, turn on Developer Mode (Settings → Privacy & Security → Developer Mode) or trust the developer (Settings → General → VPN & Device Management).
+6. Open Swift, allow it to add a VPN configuration, then paste a key or a subscription link.
+
+You can also sign Swift-iOS-unsigned.ipa with the same kind of profile in ESign, Feather, Sideloadly, zsign or a similar app.
+
+Requires iOS 26 or later. IPA Installer needs an Apple Silicon Mac with macOS 26.
 
 ## Updates
 
-On Mac, Swift checks for updates and installs them by itself. On iPhone, Swift checks for updates too: in Settings → Updates it downloads the new version and hands it to your signing app.
+On Mac, Swift checks for updates and installs them by itself. On iPhone, Swift checks for updates too: in Settings → Updates it downloads the new version and hands it to your signing app. With IPA Installer, download the new Swift-iOS-unsigned.ipa on the Mac and install it the same way, with the same certificate: Swift keeps its settings.
 
 Every update is signed with an Ed25519 key, and Swift checks the signature and the file before installing, so a forged version won't get in even if someone tampers with the files.
 
