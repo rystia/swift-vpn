@@ -78,10 +78,10 @@ Requires an Apple Silicon Mac with macOS 26 or later.
 
 Swift for iPhone goes on from a Mac with **IPA Installer**, a small app from this repository that signs Swift and installs it over the cable:
 
-1. On a Mac with Xcode (free in the App Store), download [IPA-Installer.dmg](https://github.com/rystia/swift-vpn/releases/latest/download/IPA-Installer.dmg), drag IPA Installer to Applications and open it. On first launch click **Open Anyway** in System Settings → Privacy & Security, as for Swift.
+1. On a Mac, download [IPA-Installer.dmg](https://github.com/rystia/swift-vpn/releases/latest/download/IPA-Installer.dmg), drag IPA Installer to Applications and open it. On first launch click **Open Anyway** in System Settings → Privacy & Security, as for Swift. Your own certificate doesn't need Xcode.
 2. Download [Swift-iOS-unsigned.ipa](https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa) and drop it onto the IPA Installer window.
 3. Connect the iPhone with a cable, unlock it and tap **Trust**.
-4. Choose **Own certificate**: your .p12 with its password and the provisioning profiles. They need **Network Extensions** (Packet Tunnel) and **App Groups**; one profile can sign the app and both of its extensions (the VPN and the widget). Click **Sign and Install**. A free Apple ID installs Swift too, for 7 days, but the VPN won't start.
+4. Choose **Own certificate**: your .p12 with its password and the provisioning profiles. They need **Network Extensions** (Packet Tunnel) and **App Groups**; one profile can sign the app and both of its extensions (the VPN and the widget). Click **Sign and Install**. A free Apple ID installs Swift too, for 7 days, but the VPN won't start, and this way needs Xcode (free in the App Store).
 5. If the iPhone asks, turn on Developer Mode (Settings → Privacy & Security → Developer Mode) or trust the developer (Settings → General → VPN & Device Management).
 6. Open Swift, allow it to add a VPN configuration, then paste a key or a subscription link.
 
