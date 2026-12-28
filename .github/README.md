@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/devices-phone-dark.png"><img src="assets/devices-dark.png" width="100%" alt="Swift on Mac, iPhone and Windows"></picture>
+  <picture><source media="(max-width: 600px)" srcset="assets/devices-title-phone-dark.png"><img src="assets/devices-title-dark.png" width="100%" alt="One Swift. Every device: Mac, iPhone and Windows"></picture>
 </p>
 
 <p align="center">
