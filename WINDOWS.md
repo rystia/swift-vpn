@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/get-windows-dark.png"><img src="assets/get-windows-light.png" width="118" alt="Download for Windows"></picture></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-windows-dark.png"><img src="assets/download-windows-light.png" width="294" alt="Download for Windows"></picture></a>
 </p>
 
 <p align="center">
