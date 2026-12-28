@@ -21,7 +21,7 @@
 <p align="center">
   <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/fastest-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/fastest-dark.png" width="100%" alt="Always the fastest server: one tap on the lightning button, then Swift switches by itself"></picture>
   <img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/sites-dark.png" width="50%" alt="Only where you need it: every site goes its own way"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/account-dark.png" width="50%" alt="One account: the same on every device, encrypted">
-  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/traffic-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/traffic-live-dark.svg" width="100%" alt="Traffic at a glance: through the VPN and directly, by day, week or year"></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/traffic-live-phone-dark.svg"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/traffic-live-dark.svg" width="100%" alt="Traffic at a glance: through the VPN and directly, by day, week or year"></picture>
 </p>
 
 <details>
