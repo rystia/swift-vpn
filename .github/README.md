@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="assets/link-new-dark.svg" width="124" alt="What's new"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="assets/link-support-dark.svg" width="97" alt="Support"></a>&nbsp;<a href="https://github.com/rystia/swift-vpn/tree/ru"><img src="assets/link-ru-dark.svg" width="120" alt="По-русски"></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="assets/link-new-dark.svg" width="124" alt="What's new"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="assets/link-support-dark.svg" width="97" alt="Support"></a>&nbsp;<a href="https://github.com/swift-vpn-ru"><img src="assets/link-ru-dark.svg" width="120" alt="По-русски"></a>
 </p>
 
 <p align="center">
