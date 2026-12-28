@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/icon-dark.png">
-    <img src="assets/icon-light.png" width="128" height="128" alt="Swift">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/icon-dark.png">
+    <img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/icon-light.png" width="128" height="128" alt="Swift">
   </picture>
 </p>
 
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/download-windows-dark.png"><img src="assets/download-windows-light.png" width="294" alt="Download for Windows"></picture></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-windows-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-windows-light.png" width="294" alt="Download for Windows"></picture></a>
 </p>
 
 <p align="center">
@@ -22,8 +22,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/windows-dark.png">
-    <img src="assets/windows-light.png" width="260" alt="Swift on Windows, connected">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/windows-dark.png">
+    <img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/windows-light.png" width="260" alt="Swift on Windows, connected">
   </picture>
 </p>
 

@@ -1,27 +1,27 @@
 <p align="center">
-  <img src="assets/top-waves-dark.svg" width="100%" alt="Swift: a VPN for Mac, iPhone and Windows">
+  <img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/top-waves-dark.svg" width="100%" alt="Swift: a VPN for Mac, iPhone and Windows">
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="assets/link-new-dark.svg" width="124" alt="What's new"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="assets/link-support-dark.svg" width="97" alt="Support"></a>&nbsp;<a href="https://github.com/swift-vpn-ru"><img src="assets/link-ru-dark.svg" width="120" alt="По-русски"></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-new-dark.svg" width="124" alt="What's new"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-support-dark.svg" width="97" alt="Support"></a>&nbsp;<a href="https://github.com/swift-vpn-ru"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-ru-dark.svg" width="120" alt="По-русски"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift.dmg"><picture><source media="(max-width: 600px)" srcset="assets/download-mac-phone-dark.png"><img src="assets/download-mac-dark.png" width="33.3%" alt="Download for Mac: macOS 26, Apple Silicon"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa"><picture><source media="(max-width: 600px)" srcset="assets/download-iphone-phone-dark.png"><img src="assets/download-iphone-dark.png" width="33.3%" alt="Download for iPhone: iOS 26"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(max-width: 600px)" srcset="assets/download-windows-phone-dark.png"><img src="assets/download-windows-dark.png" width="33.3%" alt="Download for Windows 11"></picture></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift.dmg"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-mac-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-mac-dark.png" width="33.3%" alt="Download for Mac: macOS 26, Apple Silicon"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-iOS-unsigned.ipa"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-iphone-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-iphone-dark.png" width="33.3%" alt="Download for iPhone: iOS 26"></picture></a><a href="https://github.com/rystia/swift-vpn/releases/latest/download/Swift-Windows-x64-Setup.exe"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-windows-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/download-windows-dark.png" width="33.3%" alt="Download for Windows 11"></picture></a>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/devices-account-phone-dark.png"><img src="assets/devices-account-dark.png" width="100%" alt="One Swift. One account. One setup. Your subscriptions and settings, the same on Mac, iPhone and Windows."></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/devices-account-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/devices-account-dark.png" width="100%" alt="One Swift. One account. One setup. Your subscriptions and settings, the same on Mac, iPhone and Windows."></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/live-phone-dark.svg"><img src="assets/live-same-dark.svg" width="100%" alt="The bird: one tap and the VPN is on"></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/live-phone-dark.svg"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/live-same-dark.svg" width="100%" alt="The bird: one tap and the VPN is on"></picture>
 </p>
 
 <p align="center">
-  <picture><source media="(max-width: 600px)" srcset="assets/fastest-phone-dark.png"><img src="assets/fastest-dark.png" width="100%" alt="Always the fastest server: one tap on the lightning button, then Swift switches by itself"></picture>
-  <img src="assets/sites-dark.png" width="50%" alt="Only where you need it: every site goes its own way"><img src="assets/account-dark.png" width="50%" alt="One account: the same on every device, encrypted">
-  <picture><source media="(max-width: 600px)" srcset="assets/traffic-phone-dark.png"><img src="assets/traffic-live-dark.svg" width="100%" alt="Traffic at a glance: through the VPN and directly, by day, week or year"></picture>
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/fastest-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/fastest-dark.png" width="100%" alt="Always the fastest server: one tap on the lightning button, then Swift switches by itself"></picture>
+  <img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/sites-dark.png" width="50%" alt="Only where you need it: every site goes its own way"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/account-dark.png" width="50%" alt="One account: the same on every device, encrypted">
+  <picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/traffic-phone-dark.png"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/traffic-live-dark.svg" width="100%" alt="Traffic at a glance: through the VPN and directly, by day, week or year"></picture>
 </p>
 
 <details>
