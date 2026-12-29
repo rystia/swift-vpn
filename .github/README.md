@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-new-dark.svg" width="124" alt="What's new"></a>&nbsp;<a href="mailto:swiftsupport17@gmail.com"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-support-dark.svg" width="97" alt="Support"></a>&nbsp;<a href="https://github.com/swift-vpn-ru"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-ru-dark.svg" width="120" alt="По-русски"></a>
+  <a href="https://github.com/rystia/swift-vpn/releases/latest"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-new-dark.svg" width="124" alt="What's new"></a>&nbsp;<a href="https://t.me/swift_vpn17"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-channel-dark.svg" width="170" alt="Telegram channel"></a>&nbsp;<a href="https://t.me/swift_support17"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-support-dark.svg" width="97" alt="Support"></a>&nbsp;<a href="https://github.com/swift-vpn-ru"><img src="https://raw.githubusercontent.com/rystia/swift-vpn/main/.github/assets/link-ru-dark.svg" width="120" alt="По-русски"></a>
 </p>
 
 <p align="center">
@@ -105,5 +105,5 @@ Every update is signed with an Ed25519 key, and Swift checks the signature and t
 <hr>
 
 <p align="center">
-  <sub>Swift is free. Thanks to <a href="https://github.com/SagerNet/sing-box">sing-box</a> (GPL-3.0) and <a href="https://github.com/XTLS/Xray-core">Xray-core</a> (MPL-2.0)<br>Questions and ideas: <a href="mailto:swiftsupport17@gmail.com">swiftsupport17@gmail.com</a></sub>
+  <sub>Swift is free. Thanks to <a href="https://github.com/SagerNet/sing-box">sing-box</a> (GPL-3.0) and <a href="https://github.com/XTLS/Xray-core">Xray-core</a> (MPL-2.0)<br>Questions and ideas: <a href="https://t.me/swift_support17">@swift_support17</a> · <a href="mailto:swiftsupport17@gmail.com">swiftsupport17@gmail.com</a></sub>
 </p>
